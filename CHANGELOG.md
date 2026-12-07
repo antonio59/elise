@@ -786,6 +786,7 @@ Run migrations:claimOrphanedData from Convex dashboard to claim all data.
 
 ### Chores
 
+- **deps**: Bump the minor-patch group across 1 directory with 7 updates (#100)
 - **deps**: Bump framer-motion from 13.4.4 to 14.14.0 (#94)
 - **deps-dev**: Bump jsdom from 30.1.3 to 31.0.1 (#92)
 - **deps**: Bump the minor-patch group across 1 directory with 7 updates (#99)
@@ -835,6 +836,7 @@ Run migrations:claimOrphanedData from Convex dashboard to claim all data.
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
