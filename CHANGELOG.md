@@ -786,6 +786,7 @@ Run migrations:claimOrphanedData from Convex dashboard to claim all data.
 
 ### Chores
 
+- **deps**: Patch auth and transitive security advisories (#107)
 - **deps**: Bump the minor-patch group with 8 updates (#105)
 - **deps**: Bump the minor-patch group with 7 updates (#103)
 - **deps**: Bump the minor-patch group with 6 updates (#101)
@@ -839,6 +840,7 @@ Run migrations:claimOrphanedData from Convex dashboard to claim all data.
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
